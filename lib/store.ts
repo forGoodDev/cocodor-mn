@@ -1,0 +1,57 @@
+export const STORE = {
+  name: "Cocodor Mongolia",
+  motto: "I'M YOUR FRAGRANCE · Байгалийн тансаг үнэрийг хамгийн ойроос",
+  logo: "https://cdn.zochil.shop/074d3f8a-0ca5-487b-981d-86a21dc588b0.png",
+  banners: [
+    {
+      id: "morning",
+      image: "https://cdn.zochil.shop/77aa638b-0bd0-429c-830a-2a972a8a3ec5.jpg",
+      eyebrow: "COCODOR MONGOLIA · FLOWER DIFFUSER",
+      title: "Байгалийн тансаг үнэрийг хамгийн ойроос",
+      subtitle: "Жинхэнэ хатаасан цэцэгтэй April Fresh, Lovely Peony тасалгааны үнэртүүлэгч.",
+    },
+    {
+      id: "meadow",
+      image: "https://cdn.zochil.shop/b82a51ce-8812-4f7c-9482-e9a67e4d1b8a.jpg",
+      eyebrow: "I'M YOUR FRAGRANCE",
+      title: "Өрөө, машин, бие арчилгааны 51 үнэртэн",
+      subtitle: "Өдөр бүр тав тух мэдрүүлэх Солонгосын №1 гэр ахуйн үнэртний брэнд.",
+    },
+    {
+      id: "wood",
+      image: "https://cdn.zochil.shop/a4a07e14-e1d9-4203-a47f-788724ce0ade.jpg",
+      eyebrow: "BOOKSTORE IN THE WOOD · 500ML",
+      title: "Нартай өглөөний модлог, дулаан амар амгалан",
+      subtitle: "Удаан барих шилэн савлагаа болон цэнэглэгч шингэнүүд бэлэн байна.",
+    },
+  ],
+  sourceUrl: "https://cocodor.mn",
+  phone: "8900-1596",
+  phoneHref: "tel:+97689001596",
+  email: "Tsenguunjargal1@gmail.com",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61563454495058&sk=directory_basic_info",
+  instagramUrl: "https://www.instagram.com/cocodor.mongolia/",
+  freeDeliveryThreshold: 250000,
+  deliveryZones: [
+    { id: "zone-a", label: "А-бүс (Хотын төв)", fee: 8000 },
+    { id: "zone-b", label: "Б-бүс (Захын бүс)", fee: 10000 },
+  ],
+  branches: [
+    {
+      id: 1,
+      badge: "ШИНЭ САЛБАР",
+      name: "Central Mall — «COCODOR»",
+      location: "Халдвартын автобусны буудлын ард, Central Mall 4 давхарт",
+      phone: "8900-1596",
+      phoneHref: "tel:+97689001596",
+    },
+    {
+      id: 2,
+      badge: "ТӨВ САЛБАР",
+      name: "Emerald Residence — «Chamos Cosmetic & Cocodor»",
+      location: "Баян-Монголын хажуу барилга, Emerald Residence хотхон төв зам дагуу",
+      phone: "9192-5166",
+      phoneHref: "tel:+97691925166",
+    },
+  ],
+} as const;

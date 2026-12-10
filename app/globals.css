@@ -1,0 +1,171 @@
+:root,
+[data-theme="day"] {
+  /* Sunlit Botanical Eucalyptus & Morning Linen (100% distinct from all other stores) */
+  --bg: #e5ebe2;
+  --bg-elevated: #dae3d6;
+  --surface: #eff4ed;
+  --surface-strong: #dfe8dc;
+  --ink: #1a2920;
+  --ink-muted: #52675a;
+  --sage: #2e6246;
+  --sage-deep: #214a34;
+  --sage-soft: rgba(46, 98, 70, 0.12);
+  --peony: #c45778;
+  --amber: #a36835;
+  --border: rgba(26, 41, 32, 0.12);
+  --border-strong: rgba(46, 98, 70, 0.34);
+  --glass: rgba(239, 244, 237, 0.9);
+  --shadow: 0 20px 50px -24px rgba(26, 48, 35, 0.24);
+  color-scheme: light;
+}
+
+[data-theme="night"] {
+  /* Evening Cedar & Botanical Herbarium */
+  --bg: #0f1813;
+  --bg-elevated: #16241d;
+  --surface: #1d2e25;
+  --surface-strong: #253b30;
+  --ink: #eef4ed;
+  --ink-muted: #a6beb0;
+  --sage: #6ec091;
+  --sage-deep: #8ad3a8;
+  --sage-soft: rgba(110, 192, 145, 0.16);
+  --peony: #e884a2;
+  --amber: #e2a76b;
+  --border: rgba(238, 244, 237, 0.12);
+  --border-strong: rgba(110, 192, 145, 0.38);
+  --glass: rgba(15, 24, 19, 0.92);
+  --shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.72);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Onest Variable", "Onest", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.font-editorial {
+  font-family: var(--font-cormorant), Georgia, "Times New Roman", serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.mobile-only {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-only {
+    display: inline-flex;
+  }
+}
+
+/* Sunlit Botanical Hero Stage (Airy light-toned showcase, NOT a dark gradient hero!) */
+.botanical-stage {
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow);
+  background: var(--surface);
+}
+
+.botanical-stage img {
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.botanical-stage:hover img {
+  transform: scale(1.025);
+}
+
+/* Scent Cards */
+.scent-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    box-shadow 0.28s ease;
+}
+
+.scent-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+.btn-sage {
+  background: var(--sage);
+  color: #f4faf5;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+[data-theme="night"] .btn-sage {
+  color: #0e1a13;
+}
+
+.btn-sage:hover {
+  background: var(--sage-deep);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-outline:hover {
+  background: var(--sage-soft);
+  border-color: var(--sage);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .botanical-stage img,
+  .scent-card,
+  .btn-sage,
+  .btn-outline {
+    transition: none !important;
+    transform: none !important;
+  }
+}
