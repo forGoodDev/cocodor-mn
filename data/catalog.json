@@ -1,0 +1,1179 @@
+{
+  "source": "https://cocodor.mn",
+  "capturedAt": "2026-12-10T04:42:06.533Z",
+  "sourceTotal": 51,
+  "categories": [
+    {
+      "id": 254270,
+      "name": "Үнэртний багц",
+      "parent": null,
+      "order": 0
+    },
+    {
+      "id": 254303,
+      "name": "Бие арчилгааны багц",
+      "parent": 254302,
+      "order": 0
+    },
+    {
+      "id": 330165,
+      "name": "COCODOR",
+      "parent": 277282,
+      "order": 0
+    },
+    {
+      "id": 254272,
+      "name": "Тасалгааны үнэртүүлэгч",
+      "parent": null,
+      "order": 1
+    },
+    {
+      "id": 254304,
+      "name": "Биеийн шингэн саван",
+      "parent": 254302,
+      "order": 1
+    },
+    {
+      "id": 330166,
+      "name": "Erumpo",
+      "parent": 277282,
+      "order": 1
+    },
+    {
+      "id": 254274,
+      "name": "Машины үнэртүүлэгч",
+      "parent": null,
+      "order": 2
+    },
+    {
+      "id": 254305,
+      "name": "Биеийн тос",
+      "parent": 254302,
+      "order": 2
+    },
+    {
+      "id": 341555,
+      "name": "Botamix",
+      "parent": 277282,
+      "order": 2
+    },
+    {
+      "id": 254276,
+      "name": "Хувцас, буйдан, хөшиг, хивс, өрөөний цацлага",
+      "parent": null,
+      "order": 3
+    },
+    {
+      "id": 254306,
+      "name": "Гарын шингэн саван",
+      "parent": 254302,
+      "order": 3
+    },
+    {
+      "id": 254296,
+      "name": "Цэнэглэгч шингэн",
+      "parent": null,
+      "order": 4
+    },
+    {
+      "id": 266757,
+      "name": "Нүүрний маск",
+      "parent": 254302,
+      "order": 4
+    },
+    {
+      "id": 254307,
+      "name": "Эмэгтэйчүүдийн угаагч",
+      "parent": 254302,
+      "order": 5
+    },
+    {
+      "id": 344306,
+      "name": "Үнэртэй ус",
+      "parent": null,
+      "order": 5
+    },
+    {
+      "id": 254308,
+      "name": "Хүүхдэд зориулсан бүтээгдэхүүн",
+      "parent": 254302,
+      "order": 6
+    },
+    {
+      "id": 303420,
+      "name": "Үс арчилгаа",
+      "parent": null,
+      "order": 6
+    },
+    {
+      "id": 254302,
+      "name": "Бие арчилгаа",
+      "parent": null,
+      "order": 7
+    },
+    {
+      "id": 254335,
+      "name": "Бүгдийг үзэх",
+      "parent": 254302,
+      "order": 7
+    },
+    {
+      "id": 277282,
+      "name": "Брендүүд",
+      "parent": null,
+      "order": 8
+    },
+    {
+      "id": 320823,
+      "name": "Гэр ахуйн хэрэглээ",
+      "parent": null,
+      "order": 9
+    }
+  ],
+  "products": [
+    {
+      "id": 987225,
+      "name": "Cocodor Flower Diffuser 100ml",
+      "sku": "",
+      "path": "/products/987225",
+      "createdAt": "2026-10-24T12:51:55.286Z",
+      "shortDescription": "",
+      "categories": [
+        254272,
+        277282,
+        330165
+      ],
+      "price": 25500,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/4bc2e05a-87d9-4a7f-b65e-5e22b37a6ae7.jpg"
+      ]
+    },
+    {
+      "id": 890605,
+      "name": "Erumpo Premium Wood Objet Diffuser 250ml",
+      "sku": "",
+      "path": "/products/890605",
+      "createdAt": "2026-05-26T08:13:28.552Z",
+      "shortDescription": "",
+      "categories": [
+        254272,
+        277282,
+        330166
+      ],
+      "price": 65000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/c8a2c364-f291-4edb-9b5e-efc41839c49d.jpg",
+        "https://cdn.zochil.shop/cded501c-bfd5-4983-a9c6-492ab4ce4114.jpg",
+        "https://cdn.zochil.shop/99748f1f-9c6b-4717-90c7-1dc73fb35593.jpg",
+        "https://cdn.zochil.shop/793283c1-abda-401f-9626-ea1fe8c4549e.jpg",
+        "https://cdn.zochil.shop/50f08c78-cf33-4671-874a-cf0f3b5297f6.jpg",
+        "https://cdn.zochil.shop/57e74527-d5c2-4b70-9631-da4367601b79.jpg"
+      ]
+    },
+    {
+      "id": 835296,
+      "name": "Cocodor Perfume Shampoo & Treatment (500mlx2) - Цэцэгсийн зөөлөн үнэртэй Шампунь & Ангижруулагч",
+      "sku": "",
+      "path": "/products/835296",
+      "createdAt": "2026-03-25T08:12:05.363Z",
+      "shortDescription": "",
+      "categories": [
+        303420
+      ],
+      "price": 71000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/d5bda745-49fa-440a-b482-d8d41255206b.jpg",
+        "https://cdn.zochil.shop/d63877a5-98e3-4ee2-969a-6b304ba9561b.jpg",
+        "https://cdn.zochil.shop/d13153c5-c33a-4b1a-bcb4-a36c358957dc.jpg"
+      ]
+    },
+    {
+      "id": 835282,
+      "name": "Cocodor Century Modern Diffuser 200ml - Бэлгэнд өгөхөд тохиромжтой төгс үнэртүүлэгч",
+      "sku": "",
+      "path": "/products/835282",
+      "createdAt": "2026-03-25T08:09:12.419Z",
+      "shortDescription": "",
+      "categories": [
+        254272,
+        277282,
+        330165
+      ],
+      "price": 37500,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/83719d38-2d40-4723-8d18-97b10b1d258c.jpg",
+        "https://cdn.zochil.shop/6bd9671a-de1c-463d-aee2-1ae9f3b74b41.jpg",
+        "https://cdn.zochil.shop/998c6b0e-1312-41e3-bb90-37b17a77f861.jpg",
+        "https://cdn.zochil.shop/77679b3f-7d7c-4bdd-af69-29cae86ccbaf.jpg",
+        "https://cdn.zochil.shop/223e7642-e32a-460b-9302-48b1303eb372.jpg",
+        "https://cdn.zochil.shop/97181ad9-5988-4d4e-8f2a-b522e087d369.jpg"
+      ]
+    },
+    {
+      "id": 752191,
+      "name": "Cocodor Christmas Diffuser 200ml",
+      "sku": "",
+      "path": "/products/752191",
+      "createdAt": "2025-11-25T08:21:17.479Z",
+      "shortDescription": "🎄 Шинэ жилийн цоо шинэ үнэртүүлэгч маань шинээр ирлээ! ☃🍒",
+      "categories": [
+        254272
+      ],
+      "price": 37500,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/99b1c874-6d2d-49bd-bfa8-67389907cc48.jpg",
+        "https://cdn.zochil.shop/73c6db60-4e20-4de0-b5f7-589a4d223f62.jpg",
+        "https://cdn.zochil.shop/fa586a03-c6ae-492a-a863-925bb2c5a832.jpg",
+        "https://cdn.zochil.shop/23c05a23-b912-4b50-b8d5-5a4f26882b1c.jpg",
+        "https://cdn.zochil.shop/b7c4b54e-3321-4418-9657-2f8c28832ce6.jpg"
+      ]
+    },
+    {
+      "id": 734822,
+      "name": "Cocodor Carousel Candle Holder Set - Тансаг лаатай бэлгийн багц",
+      "sku": "",
+      "path": "/products/734822",
+      "createdAt": "2025-10-29T08:24:12.605Z",
+      "shortDescription": "",
+      "categories": [
+        254270
+      ],
+      "price": 85000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/cf14e96e-5868-44fd-a608-94f60e27ba78.jpg",
+        "https://cdn.zochil.shop/9d13a4bb-bc8f-47a4-8fbc-c4f4a7c7cfdb.jpg",
+        "https://cdn.zochil.shop/909de9e0-94c4-4c62-b948-e39356c7f5f5.jpg",
+        "https://cdn.zochil.shop/b251d077-1e48-40b2-8f4a-51fee534cb76.jpg",
+        "https://cdn.zochil.shop/0a3c9689-3236-4da4-b984-f8aa2f1ca361.jpg",
+        "https://cdn.zochil.shop/745be86a-9bb2-4b83-b72b-874344d6a8d3.jpg",
+        "https://cdn.zochil.shop/f4defa0b-5980-4e08-a0a2-243a096b2fcc.jpg"
+      ]
+    },
+    {
+      "id": 714557,
+      "name": "Cocodor Ocean Diffuser 200ml",
+      "sku": "",
+      "path": "/products/714557",
+      "createdAt": "2025-09-18T10:21:26.266Z",
+      "shortDescription": "",
+      "categories": [
+        254272
+      ],
+      "price": 35000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/26ac643f-c13f-4ddb-abb8-57c6425b34df.jpg",
+        "https://cdn.zochil.shop/c46e4c8a-6350-453f-af9b-8298feb233e8.jpg",
+        "https://cdn.zochil.shop/8f1b4499-9f60-4471-b27a-14b574d42e53.jpg",
+        "https://cdn.zochil.shop/61210125-9cdf-47b3-a479-0b85cc1eff36.jpg",
+        "https://cdn.zochil.shop/2c3b44c3-c85e-4102-9a86-569b3e5d7ddf.jpg"
+      ]
+    },
+    {
+      "id": 699488,
+      "name": "Cocodor Cherry Blossom Diffuser 200ml",
+      "sku": "",
+      "path": "/products/699488",
+      "createdAt": "2025-08-17T07:23:01.608Z",
+      "shortDescription": "",
+      "categories": [
+        254272
+      ],
+      "price": 35000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/44b607fe-ff8d-459d-909d-83ea641885fa.jpg",
+        "https://cdn.zochil.shop/3805bb82-e25a-41d4-bea0-f4363770ca3f.jpg",
+        "https://cdn.zochil.shop/2cdbad14-5dae-43d8-97b5-5bf5759547de.jpg",
+        "https://cdn.zochil.shop/3f65fc03-5e41-4d6b-a0bf-93f10f95daf9.jpg"
+      ]
+    },
+    {
+      "id": 699482,
+      "name": "Cocodor Classic Diffuser 100ml",
+      "sku": "",
+      "path": "/products/699482",
+      "createdAt": "2025-08-17T06:59:22.389Z",
+      "shortDescription": "",
+      "categories": [
+        254272
+      ],
+      "price": 23500,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/0688ace7-4193-494f-91c2-bbf9cd5f350e.jpg",
+        "https://cdn.zochil.shop/01f1b799-8763-47bb-968f-6ce035b545fa.jpg",
+        "https://cdn.zochil.shop/354fb3bf-e3fe-4ece-9394-a4b5b26f94b9.jpg",
+        "https://cdn.zochil.shop/4589ffb5-4916-4570-9317-140ed85a8a02.jpg",
+        "https://cdn.zochil.shop/f7daa20c-8e19-4504-87cd-0cc69422554b.jpg",
+        "https://cdn.zochil.shop/36473f79-53a3-4a4c-b9d0-6ed0233f4110.jpg"
+      ]
+    },
+    {
+      "id": 699473,
+      "name": "Cocodor Шилмэл Үнэртэн Бэлгийн Багц 800ml",
+      "sku": "",
+      "path": "/products/699473",
+      "createdAt": "2025-08-17T05:48:05.573Z",
+      "shortDescription": "Хайртай бүхэндээ хамгийн гоё үнэрээр талархлаа илэрхийлье.",
+      "categories": [
+        254270
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/5d6dc5e2-ed18-405a-8941-f5bd9df0409f.jpg",
+        "https://cdn.zochil.shop/843f3693-d0e6-4095-b7fb-6c616197a19f.jpg",
+        "https://cdn.zochil.shop/0e957565-c71b-4040-90f3-26b8aaa2f9cc.jpg",
+        "https://cdn.zochil.shop/c6316213-4726-43ff-a247-bfe9972b5866.jpg",
+        "https://cdn.zochil.shop/db7f4f48-811f-4e5e-ba54-856c3869e5a2.jpg",
+        "https://cdn.zochil.shop/fdbd5b49-1162-4f65-872f-2bbd53ecaa7b.jpg",
+        "https://cdn.zochil.shop/66eaa38c-f10a-47c1-a06c-788d0db04039.jpg"
+      ]
+    },
+    {
+      "id": 699472,
+      "name": "Cocodor Дөрвөн Улирал Бэлгийн Багц 800ml",
+      "sku": "",
+      "path": "/products/699472",
+      "createdAt": "2025-08-17T05:42:35.852Z",
+      "shortDescription": "Дөрвөн улирлыг нэг хайрцагт багтаасан бэлгийн багц.",
+      "categories": [
+        254270
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/782bd939-b54c-458f-b9fe-c04f7c8f45e2.jpg",
+        "https://cdn.zochil.shop/ee9b19ed-c407-4d7e-9208-5bcbaebd74dd.jpg",
+        "https://cdn.zochil.shop/0fdf98e4-b1bf-40a0-8c85-ed2b7c1352b7.jpg",
+        "https://cdn.zochil.shop/0a3480f9-6ee7-40ea-9fab-412f2e5ebee2.jpg",
+        "https://cdn.zochil.shop/d8a52b6a-9243-4752-b9f1-c345eedd2a7a.jpg",
+        "https://cdn.zochil.shop/9018ada5-34b1-4d2e-9d9f-832182f85000.jpg",
+        "https://cdn.zochil.shop/9f672bd4-803c-4b3f-a3bd-487fd28cbd8f.jpg",
+        "https://cdn.zochil.shop/5d124e5a-d02a-4d45-a259-decb53feeb07.jpg"
+      ]
+    },
+    {
+      "id": 699235,
+      "name": "Cocodor Perfume Hand Wash 500ml",
+      "sku": "",
+      "path": "/products/699235",
+      "createdAt": "2025-08-16T13:33:02.404Z",
+      "shortDescription": "Үнэртэй устай гарын шингэн саван.",
+      "categories": [
+        254302,
+        254306,
+        254335
+      ],
+      "price": 29000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/b8e028b9-1597-4af9-8805-80feb71a41eb.jpg",
+        "https://cdn.zochil.shop/c136fd95-bb35-490e-828a-1c3de80f52de.jpg",
+        "https://cdn.zochil.shop/9007e158-5d25-4ebe-b132-076b22431f90.jpg",
+        "https://cdn.zochil.shop/ee0bf89e-3bff-4064-b439-f7c7c35c8308.jpg"
+      ]
+    },
+    {
+      "id": 699234,
+      "name": "Cocodor Dafume Perfume Body Lotion 1000ml",
+      "sku": "",
+      "path": "/products/699234",
+      "createdAt": "2025-08-16T13:28:22.468Z",
+      "shortDescription": "",
+      "categories": [
+        254302,
+        254305,
+        254335
+      ],
+      "price": 46000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/26a66791-e592-47fb-b86b-a9960a7d7bef.jpg",
+        "https://cdn.zochil.shop/765bb814-4f0e-4217-9a33-3f10effce6e2.jpg"
+      ]
+    },
+    {
+      "id": 699230,
+      "name": "Cocodor W Diffuser 200ml",
+      "sku": "",
+      "path": "/products/699230",
+      "createdAt": "2025-08-16T13:17:37.571Z",
+      "shortDescription": "",
+      "categories": [
+        254272
+      ],
+      "price": 29500,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/fdc79913-3870-4333-80c8-8dc26e4535fa.jpg",
+        "https://cdn.zochil.shop/11c786bd-d26f-48a5-9eb2-a131ec8f7629.jpg",
+        "https://cdn.zochil.shop/dab5ec86-3e0d-4c3a-8b7b-039b5144d032.jpg",
+        "https://cdn.zochil.shop/722c0d43-7582-4d89-b62e-bba918a7f990.jpg"
+      ]
+    },
+    {
+      "id": 699215,
+      "name": "Cocodor Fabric Perfume - Хувцас, Буйдан, Хөшиг, Хивс Үнэртэй Ус 500ml",
+      "sku": "",
+      "path": "/products/699215",
+      "createdAt": "2025-08-16T12:19:03.085Z",
+      "shortDescription": "",
+      "categories": [
+        254276
+      ],
+      "price": 31500,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/1b50e130-b74a-4406-86ef-902e9a9529fe.jpg",
+        "https://cdn.zochil.shop/465e6ba6-283f-46e9-9a4c-8cac4ffc08b6.jpg",
+        "https://cdn.zochil.shop/7e3c6f13-653f-40cc-b7cd-2ec2028fb5aa.jpg",
+        "https://cdn.zochil.shop/59ec60fd-5664-4d50-b532-cf54a2a4e60e.jpg"
+      ]
+    },
+    {
+      "id": 699214,
+      "name": "Cocodor Fabric Perfume - Гадуур хувцасны үнэр дарагч 250ml",
+      "sku": "",
+      "path": "/products/699214",
+      "createdAt": "2025-08-16T12:08:05.993Z",
+      "shortDescription": "",
+      "categories": [
+        254276
+      ],
+      "price": 19500,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/69f83c76-866d-467f-b8aa-28aeef552a1c.jpg",
+        "https://cdn.zochil.shop/39f7bf41-01b4-4b20-b4a4-957f997672ba.jpg",
+        "https://cdn.zochil.shop/d765de0f-0394-42d9-9397-5f7fe3ada750.jpg",
+        "https://cdn.zochil.shop/f86fb7ac-6627-47ba-908f-3e434351b532.jpg"
+      ]
+    },
+    {
+      "id": 699206,
+      "name": "Cocodor Rose Flower Diffuser 200ml",
+      "sku": "",
+      "path": "/products/699206",
+      "createdAt": "2025-08-16T11:42:29.865Z",
+      "shortDescription": "",
+      "categories": [
+        254272
+      ],
+      "price": 56000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/69c46d4b-1534-4d96-8837-bad77bcc478e.jpg",
+        "https://cdn.zochil.shop/7528af24-a377-4fb4-8966-3bc9f911bcfa.jpg",
+        "https://cdn.zochil.shop/a02bb7b0-6326-40b5-a001-19d98d9c43a9.jpg",
+        "https://cdn.zochil.shop/9c8e6295-20d0-45c5-b461-f7475dd67785.jpg"
+      ]
+    },
+    {
+      "id": 699204,
+      "name": "Botamix HoneyMill Moisture Body Wash 950ml",
+      "sku": "",
+      "path": "/products/699204",
+      "createdAt": "2025-08-16T11:36:25.124Z",
+      "shortDescription": "",
+      "categories": [
+        254302,
+        254304,
+        254335,
+        277282,
+        341555
+      ],
+      "price": 44000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/b42e354c-8db6-4e33-863b-6f239d59613d.jpg"
+      ]
+    },
+    {
+      "id": 699018,
+      "name": "LactoDerm Beneficial Moisturizing Set - Бие Арчилгааны Чийгшүүлэх Сет",
+      "sku": "",
+      "path": "/products/699018",
+      "createdAt": "2025-08-15T13:51:31.350Z",
+      "shortDescription": "",
+      "categories": [
+        254302,
+        254303,
+        254335
+      ],
+      "price": 93000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/31c2b642-07ca-4179-8967-9317e279ff2d.jpg",
+        "https://cdn.zochil.shop/47991ebd-d710-40ef-bbf8-f1e64c1f7800.png",
+        "https://cdn.zochil.shop/6d407ab8-e4ff-4916-a551-8b3f3715b5dc.jpg"
+      ]
+    },
+    {
+      "id": 699003,
+      "name": "Botamix Хуйх Арчилгааны Эмчилгээний Сет",
+      "sku": "",
+      "path": "/products/699003",
+      "createdAt": "2025-08-15T13:35:10.906Z",
+      "shortDescription": "🌿 Хуйхны асуудлыг дээд зэргээр шийдэж өгөх хамгийн үр дүнтэй шампунь, тэжээлийн тос",
+      "categories": [
+        303420,
+        277282,
+        341555
+      ],
+      "price": 116000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/aba72ca0-1115-4e02-971b-3459a3cb69f3.jpg"
+      ]
+    },
+    {
+      "id": 698998,
+      "name": "Botamix HoneyMill Moisture Body Lotion 950ml",
+      "sku": "",
+      "path": "/products/698998",
+      "createdAt": "2025-08-15T13:27:14.489Z",
+      "shortDescription": "",
+      "categories": [
+        254302,
+        254335,
+        254305,
+        277282,
+        341555
+      ],
+      "price": 58000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/6b8743cd-f723-41c9-883b-990948cdff35.jpg"
+      ]
+    },
+    {
+      "id": 987220,
+      "name": "Cocodor Grande Diffuser 500ml",
+      "sku": "",
+      "path": "/products/987220",
+      "createdAt": "2026-10-24T12:39:08.234Z",
+      "shortDescription": "",
+      "categories": [
+        254272,
+        277282,
+        330165
+      ],
+      "price": 50500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/8cf8b1f6-89b7-4783-88fb-9dccbdd0b193.jpg",
+        "https://cdn.zochil.shop/b86bd122-eaba-4291-bc58-eade2dea8fd7.jpg",
+        "https://cdn.zochil.shop/d07226c6-5e03-4141-8041-4793850e30a1.jpg"
+      ]
+    },
+    {
+      "id": 957800,
+      "name": "Cocodor Signature Diffuser 120ml Black Cherry",
+      "sku": "",
+      "path": "/products/957800",
+      "createdAt": "2026-09-17T08:25:58.028Z",
+      "shortDescription": "",
+      "categories": [
+        254272,
+        330165,
+        277282
+      ],
+      "price": 25500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/8b77ac65-efb6-4ec0-b937-c132b5308106.jpg",
+        "https://cdn.zochil.shop/9c3dc801-5ef5-4ad5-92f3-69b1e5937900.jpg",
+        "https://cdn.zochil.shop/bee3616a-0280-437b-9a81-1aefe26f22e2.jpg",
+        "https://cdn.zochil.shop/c0210e51-3ae3-41c4-86ae-796eac45462d.jpg"
+      ]
+    },
+    {
+      "id": 890662,
+      "name": "Erumpo цэнэглэгч шингэн 250ml",
+      "sku": "",
+      "path": "/products/890662",
+      "createdAt": "2026-05-26T10:03:03.433Z",
+      "shortDescription": "",
+      "categories": [
+        254296,
+        277282,
+        330166
+      ],
+      "price": 44000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a2b26edb-6636-4a34-9df2-cc61e93a8cbb.jpg",
+        "https://cdn.zochil.shop/5b0d4c54-c91a-4f43-99a5-3d314e8104b1.jpg",
+        "https://cdn.zochil.shop/8436ed50-1aad-439e-84c8-e66aec2acea8.jpg"
+      ]
+    },
+    {
+      "id": 890653,
+      "name": "Erumpo Fabric & Room Perfume - Хувцас, өрөөний цацлага 250ml",
+      "sku": "",
+      "path": "/products/890653",
+      "createdAt": "2026-05-26T09:52:47.316Z",
+      "shortDescription": "",
+      "categories": [
+        254335,
+        277282,
+        330166,
+        254276
+      ],
+      "price": 33000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/9962b3e3-a737-44f9-bdc4-0508b4990ebf.jpg",
+        "https://cdn.zochil.shop/d6281cf2-cda2-4eb5-84ec-6b0b108dc014.jpg",
+        "https://cdn.zochil.shop/0a24d79d-a84e-4a06-bce2-0115c6c3fd58.jpg"
+      ]
+    },
+    {
+      "id": 890609,
+      "name": "Erumpo Black Wood Premium Diffuser 250ml",
+      "sku": "",
+      "path": "/products/890609",
+      "createdAt": "2026-05-26T08:26:13.473Z",
+      "shortDescription": "",
+      "categories": [
+        254272,
+        277282,
+        330166
+      ],
+      "price": 65000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b860d3b9-0746-489f-a062-3313c84b35d8.jpg",
+        "https://cdn.zochil.shop/8c174e52-c7d1-4528-b0f6-2f34cf7b7927.jpg",
+        "https://cdn.zochil.shop/8bb28934-56bf-46b3-8af5-f43fa83d7b48.jpg"
+      ]
+    },
+    {
+      "id": 868417,
+      "name": "Aroma Pods Capsule - Тансаг үнэртэй капсул угаалгын нунтаг",
+      "sku": "",
+      "path": "/products/868417",
+      "createdAt": "2026-04-21T05:37:11.708Z",
+      "shortDescription": "",
+      "categories": [
+        320823
+      ],
+      "price": 35000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/d19f1a9a-0edf-4a11-bba9-24978dc0cf6f.png",
+        "https://cdn.zochil.shop/4c90e76c-17be-4bcc-bb64-089a91d42fd8.png",
+        "https://cdn.zochil.shop/450d8e08-5ab5-4990-8ed9-67e4b7ef7629.png"
+      ]
+    },
+    {
+      "id": 835279,
+      "name": "Cocodor Flower Diffuser 120ml",
+      "sku": "",
+      "path": "/products/835279",
+      "createdAt": "2026-03-25T08:08:00.082Z",
+      "shortDescription": "",
+      "categories": [
+        254272
+      ],
+      "price": 27500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/1ce84c89-bc2f-40e7-8e92-70e928686f83.jpg",
+        "https://cdn.zochil.shop/5e55421a-e326-43af-82e6-182088ab9e7e.jpg",
+        "https://cdn.zochil.shop/fa2abcd8-195d-46ab-ad6f-36b7524b04db.jpg",
+        "https://cdn.zochil.shop/63dddba0-2bad-485f-a7f1-1539717b3390.jpg"
+      ]
+    },
+    {
+      "id": 835276,
+      "name": "Cocodor Signature Collection (50mlx3ea) - Бэлгийн багц дотроо 3 ширхэгтэй",
+      "sku": "",
+      "path": "/products/835276",
+      "createdAt": "2026-03-25T08:06:24.254Z",
+      "shortDescription": "",
+      "categories": [
+        254270
+      ],
+      "price": 58000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/12927667-3438-4b97-b3b4-78c305283225.jpg",
+        "https://cdn.zochil.shop/bc90c68d-cda6-4ea5-93ca-f3075adb8c1c.jpg",
+        "https://cdn.zochil.shop/64e0db96-125b-4347-a9af-d88992eda81f.jpg",
+        "https://cdn.zochil.shop/6b35a1fc-f928-43e6-81e5-fc9b1c261a4e.png",
+        "https://cdn.zochil.shop/1459ffb2-3855-42f9-99ba-b08c70a639fd.jpg",
+        "https://cdn.zochil.shop/aa685864-bdfb-4973-b068-3afa39557932.jpg",
+        "https://cdn.zochil.shop/d9a6a9da-72f1-441a-adab-16cb7cdafd98.jpg"
+      ]
+    },
+    {
+      "id": 766609,
+      "name": "Special Set",
+      "sku": "",
+      "path": "/products/766609",
+      "createdAt": "2025-12-21T13:25:45.962Z",
+      "shortDescription": "🪻 Тайвшруулах, алжаал тайлах лаванда цэцгийн багц!",
+      "categories": [
+        254270
+      ],
+      "price": 90000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/643e6187-9bfe-4db6-b056-f0e8ac5cba26.jpg"
+      ]
+    },
+    {
+      "id": 734854,
+      "name": "Cocodor Classic Car Diffuser - Машины үнэртүүлэгч 160ml",
+      "sku": "",
+      "path": "/products/734854",
+      "createdAt": "2025-10-29T08:35:25.274Z",
+      "shortDescription": "",
+      "categories": [
+        254274
+      ],
+      "price": 33500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/4688a26b-f05b-4a54-a775-b4ab9763651a.jpg",
+        "https://cdn.zochil.shop/01af0790-5a83-4663-b560-67c4b41ee5d3.jpg",
+        "https://cdn.zochil.shop/a32b57e0-d464-4c33-8938-f704df3a3a6d.jpg",
+        "https://cdn.zochil.shop/d489bf9f-f567-4219-ab04-76fce01b6209.jpg"
+      ]
+    },
+    {
+      "id": 734819,
+      "name": "Special Sale",
+      "sku": "",
+      "path": "/products/734819",
+      "createdAt": "2025-10-29T08:22:30.899Z",
+      "shortDescription": "🌸 Сэтгэл татам зөөлөн үнэртэн багц!",
+      "categories": [
+        254270
+      ],
+      "price": 90000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/38f70a33-b734-4905-adf3-43b77bb9bca5.jpg"
+      ]
+    },
+    {
+      "id": 734815,
+      "name": "Botamix Тэжээл Чийгшил Өгөх Үс Арчилгааны Багц",
+      "sku": "",
+      "path": "/products/734815",
+      "createdAt": "2025-10-29T08:16:59.603Z",
+      "shortDescription": "",
+      "categories": [
+        303420,
+        277282,
+        341555
+      ],
+      "price": 88000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/22f64035-eebb-4f28-b543-d5a5cc1a83ec.jpg"
+      ]
+    },
+    {
+      "id": 714660,
+      "name": "Special Set",
+      "sku": "",
+      "path": "/products/714660",
+      "createdAt": "2025-09-18T17:58:28.472Z",
+      "shortDescription": "🍒 Чихэрлэг исгэлэн черри жимсний багц!",
+      "categories": [
+        254270,
+        259374
+      ],
+      "price": 90000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/35fb515d-78a3-44e1-a928-48619fe04a18.jpg"
+      ]
+    },
+    {
+      "id": 714659,
+      "name": "Special Set",
+      "sku": "",
+      "path": "/products/714659",
+      "createdAt": "2025-09-18T17:32:51.351Z",
+      "shortDescription": "🌷 Сэтгэл татам цэцэгсийн зөөлөн үнэртэн багц!",
+      "categories": [
+        259374,
+        254270
+      ],
+      "price": 90000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/7999b23e-d6f7-4105-8584-1016287673b4.jpg"
+      ]
+    },
+    {
+      "id": 699485,
+      "name": "Cocodor Forest Diffuser 200ml",
+      "sku": "",
+      "path": "/products/699485",
+      "createdAt": "2025-08-17T07:10:09.678Z",
+      "shortDescription": "",
+      "categories": [
+        254272
+      ],
+      "price": 35000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/886853f4-2c1b-48a3-b7fc-6008c5291288.jpg",
+        "https://cdn.zochil.shop/7ce19ce9-465c-4a4d-b707-ace51fd808f7.jpg",
+        "https://cdn.zochil.shop/438ce8f9-f67d-45af-b4b2-d29883f26925.jpg"
+      ]
+    },
+    {
+      "id": 699483,
+      "name": "Cocodor Wood Ball Diffuser - Машин Үнэртүүлэгч 50ml",
+      "sku": "",
+      "path": "/products/699483",
+      "createdAt": "2025-08-17T07:02:43.204Z",
+      "shortDescription": "",
+      "categories": [
+        254274
+      ],
+      "price": 21000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/26fcde61-dce8-4a95-821d-33e5254ec0de.jpg",
+        "https://cdn.zochil.shop/37702396-340e-43c5-8bd0-841ac52e4d39.jpg",
+        "https://cdn.zochil.shop/ec07379d-86cd-433c-b81e-b4e41473816b.jpg",
+        "https://cdn.zochil.shop/5df5f0a9-01fd-406b-8a8a-f299a4d9db52.jpg"
+      ]
+    },
+    {
+      "id": 699481,
+      "name": "Cocodor Classic Diffuser 100ml",
+      "sku": "",
+      "path": "/products/699481",
+      "createdAt": "2025-08-17T06:46:57.577Z",
+      "shortDescription": "Лаванда цэцгийн сэтгэл татам үнэртэн",
+      "categories": [
+        254272
+      ],
+      "price": 23500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a4d741aa-8b25-4897-8edc-4d0d3501edcb.jpg",
+        "https://cdn.zochil.shop/095cb22d-8ca0-46a7-8328-14911495f34b.jpg",
+        "https://cdn.zochil.shop/4930de1b-c35d-4313-be58-8c7e9e88f9d9.jpg",
+        "https://cdn.zochil.shop/5a6c809e-3795-41b3-8098-da06b0217e6a.jpg",
+        "https://cdn.zochil.shop/df516d38-fba1-4e3f-b7b6-a60f24ba6442.jpg",
+        "https://cdn.zochil.shop/2c9f1543-d1c7-4a4b-8a9f-5722f8087fff.jpg"
+      ]
+    },
+    {
+      "id": 699480,
+      "name": "Cocodor Classic Diffuser 100ml",
+      "sku": "",
+      "path": "/products/699480",
+      "createdAt": "2025-08-17T06:40:16.177Z",
+      "shortDescription": "Черри жимсний чихэрлэг үнэртэн",
+      "categories": [
+        254272
+      ],
+      "price": 23500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/77b3cec6-965d-4e9d-b97d-8e898dd575a2.jpg",
+        "https://cdn.zochil.shop/d2d44949-f03c-4115-9223-2f1dee9bb3d5.jpg",
+        "https://cdn.zochil.shop/57dfcc22-3999-4250-9054-ec0ea8bd779e.jpg",
+        "https://cdn.zochil.shop/ea8ae8a4-8858-496c-99c9-6dec92c467df.jpg"
+      ]
+    },
+    {
+      "id": 699479,
+      "name": "Cocodor Signature Diffuser 120ml",
+      "sku": "",
+      "path": "/products/699479",
+      "createdAt": "2025-08-17T06:31:24.059Z",
+      "shortDescription": "Тансаг цэцэгсийн үнэртэн",
+      "categories": [
+        254272
+      ],
+      "price": 25500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/e2c26ce0-1c58-4c6e-bdfa-1a5919cf95b7.jpg",
+        "https://cdn.zochil.shop/52666c40-49c1-499c-99d8-cf9c98b17ac7.jpg",
+        "https://cdn.zochil.shop/71e1de07-1a2d-4d3a-a99a-55497efc26da.jpg",
+        "https://cdn.zochil.shop/339f146f-b441-427f-b8e6-3944f810de8b.jpg",
+        "https://cdn.zochil.shop/9d802d5f-c6b2-40b9-98d1-ce5ac3e22fec.jpg",
+        "https://cdn.zochil.shop/60d1bd95-9948-459b-adc7-328756788082.jpg"
+      ]
+    },
+    {
+      "id": 699475,
+      "name": "Cocodor Signature Diffuser 120ml",
+      "sku": "",
+      "path": "/products/699475",
+      "createdAt": "2025-08-17T06:03:25.125Z",
+      "shortDescription": "Черри жимсний чихэрлэг үнэртэн",
+      "categories": [
+        254272
+      ],
+      "price": 25500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/765ea530-9f8b-4bf5-aab5-4a54f18268cf.jpg",
+        "https://cdn.zochil.shop/f7588f16-dad2-4676-a3fd-fcea3cbead0c.jpg",
+        "https://cdn.zochil.shop/7ddb2b49-f04a-49fd-930f-ef81ae62fc89.jpg",
+        "https://cdn.zochil.shop/cb9fbe63-8ba0-4d9e-ade8-62f081371540.jpg",
+        "https://cdn.zochil.shop/02b7d604-5614-4695-8a7a-0f06370e7457.jpg"
+      ]
+    },
+    {
+      "id": 699232,
+      "name": "Cocodor Refill буюу цэнэглэгч шингэн 200ml",
+      "sku": "",
+      "path": "/products/699232",
+      "createdAt": "2025-08-16T13:20:11.665Z",
+      "shortDescription": "",
+      "categories": [
+        254296
+      ],
+      "price": 19000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/63a49692-dddc-4301-bf80-75fe7b2d2ba6.jpg",
+        "https://cdn.zochil.shop/4c6316bd-006d-4d10-8516-1d4828debc9a.jpg",
+        "https://cdn.zochil.shop/e7a4d5f8-84b0-4250-880a-debba50c557c.jpg",
+        "https://cdn.zochil.shop/08e1aeec-d9a9-422d-ae16-50be5edf819e.jpg"
+      ]
+    },
+    {
+      "id": 699225,
+      "name": "Botamix HoneyMill Moisture Treatment 950ml",
+      "sku": "",
+      "path": "/products/699225",
+      "createdAt": "2025-08-16T13:00:13.838Z",
+      "shortDescription": "",
+      "categories": [
+        303420,
+        277282,
+        341555
+      ],
+      "price": 44000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b2e36921-7f58-46f0-9cf8-8037a40c50d9.jpg"
+      ]
+    },
+    {
+      "id": 699222,
+      "name": "Botamix HoneyMill Moisture Shampoo 950ml",
+      "sku": "",
+      "path": "/products/699222",
+      "createdAt": "2025-08-16T12:48:43.702Z",
+      "shortDescription": "",
+      "categories": [
+        303420,
+        277282,
+        341555
+      ],
+      "price": 44000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/390ae21e-5b2c-4210-9d37-012052ae9398.jpg"
+      ]
+    },
+    {
+      "id": 699216,
+      "name": "Cocodor Fabric Perfume 80ml",
+      "sku": "",
+      "path": "/products/699216",
+      "createdAt": "2025-08-16T12:25:22.869Z",
+      "shortDescription": "",
+      "categories": [
+        254276
+      ],
+      "price": 13500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/9ada450f-a9e2-43d1-959c-fc845b811ff3.jpg",
+        "https://cdn.zochil.shop/dad09293-1bfd-435a-a0b9-6b3dbad485ea.jpg",
+        "https://cdn.zochil.shop/e717f64e-7fba-4b4a-8cd9-9a75dfcfa2cb.jpg",
+        "https://cdn.zochil.shop/9b8a2e25-1845-47ff-ae0a-79d302125691.jpg",
+        "https://cdn.zochil.shop/cf557e0d-43fb-4fa4-992f-e0c21590843e.jpg",
+        "https://cdn.zochil.shop/cd6c2580-26cc-4802-bb0e-af065faef29b.jpg"
+      ]
+    },
+    {
+      "id": 699213,
+      "name": "Botamix Тэжээл Чийгшил Өгөх Бие Арчилгааны Багц",
+      "sku": "",
+      "path": "/products/699213",
+      "createdAt": "2025-08-16T12:00:28.264Z",
+      "shortDescription": "",
+      "categories": [
+        254302,
+        254303,
+        254335,
+        277282,
+        341555
+      ],
+      "price": 102000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/f049ba6d-c5b1-4d20-880d-a80dac50b6cb.jpg"
+      ]
+    },
+    {
+      "id": 699209,
+      "name": "Cocodor White Flower Diffuser 200ml",
+      "sku": "",
+      "path": "/products/699209",
+      "createdAt": "2025-08-16T11:56:59.967Z",
+      "shortDescription": "",
+      "categories": [
+        254272
+      ],
+      "price": 38000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/7d85f2ee-c520-4ce5-b2a4-38252f8b026b.jpg",
+        "https://cdn.zochil.shop/55a829e2-27d8-4bf8-8bb8-f1bd9564c20a.webp"
+      ]
+    },
+    {
+      "id": 699155,
+      "name": "LactoDerm Beneficial Moisturizing Body Wash 500ml",
+      "sku": "",
+      "path": "/products/699155",
+      "createdAt": "2025-08-16T08:51:03.784Z",
+      "shortDescription": "",
+      "categories": [
+        254302,
+        254304,
+        254308,
+        254335
+      ],
+      "price": 44500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/4b3e6ed9-b7ed-4cb0-945e-0e40ff6d65d6.jpg",
+        "https://cdn.zochil.shop/5592259f-c9f3-474e-bb4c-2fba90762db9.png"
+      ]
+    },
+    {
+      "id": 699154,
+      "name": "LactoDerm Beneficial Moisturizing Body Lotion 500ml",
+      "sku": "",
+      "path": "/products/699154",
+      "createdAt": "2025-08-16T08:45:55.913Z",
+      "shortDescription": "",
+      "categories": [
+        254302,
+        254305,
+        254308,
+        254335
+      ],
+      "price": 48500,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/711db32b-c798-41f5-aee3-bf1fc5273086.jpg"
+      ]
+    },
+    {
+      "id": 699153,
+      "name": "Botamix Хуйхны эмчилгээний шампунь 490ml",
+      "sku": "",
+      "path": "/products/699153",
+      "createdAt": "2025-08-16T08:43:08.404Z",
+      "shortDescription": "",
+      "categories": [
+        303420,
+        277282,
+        341555
+      ],
+      "price": 58000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/dd93f72f-4a3d-4d71-bcfe-86bd187122fd.jpg"
+      ]
+    },
+    {
+      "id": 699152,
+      "name": "Botamix Хуйхны тэжээлийн тос 490ml",
+      "sku": "",
+      "path": "/products/699152",
+      "createdAt": "2025-08-16T08:40:16.076Z",
+      "shortDescription": "",
+      "categories": [
+        303420,
+        277282,
+        341555
+      ],
+      "price": 58000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/cb84a737-456a-4584-b833-687702d685c0.jpg"
+      ]
+    }
+  ]
+}
