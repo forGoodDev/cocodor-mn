@@ -1,41 +1,45 @@
 :root,
 [data-theme="day"] {
-  /* Sunlit Botanical Eucalyptus & Morning Linen (100% distinct from all other stores) */
-  --bg: #e5ebe2;
-  --bg-elevated: #dae3d6;
-  --surface: #eff4ed;
-  --surface-strong: #dfe8dc;
-  --ink: #1a2920;
-  --ink-muted: #52675a;
-  --sage: #2e6246;
-  --sage-deep: #214a34;
-  --sage-soft: rgba(46, 98, 70, 0.12);
-  --peony: #c45778;
-  --amber: #a36835;
-  --border: rgba(26, 41, 32, 0.12);
-  --border-strong: rgba(46, 98, 70, 0.34);
-  --glass: rgba(239, 244, 237, 0.9);
-  --shadow: 0 20px 50px -24px rgba(26, 48, 35, 0.24);
+  /* Rich Warm Sandstone-Taupe, Apothecary Amber Glass & Deep Botanical Cedar — NO white/pale washout */
+  --bg: #cbbda9;
+  --bg-elevated: #beae96;
+  --surface: #d8ccb9;
+  --surface-strong: #c2b29b;
+  --cedar-band: #1f3326;
+  --cedar-ink: #f4ece0;
+  --ink: #221710;
+  --ink-muted: #4f3d30;
+  --amber: #8d431c;
+  --amber-bright: #ab5526;
+  --amber-soft: rgba(141, 67, 28, 0.15);
+  --peony: #a82852;
+  --forest: #244a33;
+  --border: rgba(34, 23, 16, 0.16);
+  --border-strong: rgba(141, 67, 28, 0.42);
+  --glass: rgba(31, 51, 38, 0.92);
+  --shadow: 0 24px 56px -22px rgba(34, 23, 16, 0.34);
   color-scheme: light;
 }
 
 [data-theme="night"] {
-  /* Evening Cedar & Botanical Herbarium */
-  --bg: #0f1813;
-  --bg-elevated: #16241d;
-  --surface: #1d2e25;
-  --surface-strong: #253b30;
-  --ink: #eef4ed;
-  --ink-muted: #a6beb0;
-  --sage: #6ec091;
-  --sage-deep: #8ad3a8;
-  --sage-soft: rgba(110, 192, 145, 0.16);
-  --peony: #e884a2;
-  --amber: #e2a76b;
-  --border: rgba(238, 244, 237, 0.12);
-  --border-strong: rgba(110, 192, 145, 0.38);
-  --glass: rgba(15, 24, 19, 0.92);
-  --shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.72);
+  /* Midnight Cedar Apothecary & Glowing Amber Glass */
+  --bg: #101813;
+  --bg-elevated: #18241d;
+  --surface: #203026;
+  --surface-strong: #2a3e32;
+  --cedar-band: #16221b;
+  --cedar-ink: #f5ede0;
+  --ink: #f5ede0;
+  --ink-muted: #c2b7a6;
+  --amber: #e2964f;
+  --amber-bright: #f2ae6b;
+  --amber-soft: rgba(226, 150, 79, 0.18);
+  --peony: #e86b92;
+  --forest: #67b988;
+  --border: rgba(245, 237, 224, 0.13);
+  --border-strong: rgba(226, 150, 79, 0.44);
+  --glass: rgba(16, 24, 19, 0.92);
+  --shadow: 0 28px 64px -20px rgba(0, 0, 0, 0.78);
   color-scheme: dark;
 }
 
@@ -92,25 +96,66 @@ textarea {
   }
 }
 
-/* Sunlit Botanical Hero Stage (Airy light-toned showcase, NOT a dark gradient hero!) */
-.botanical-stage {
+/* Full-Bleed Sensory Fragrance Atelier Hero */
+.apothecary-hero {
   position: relative;
-  border-radius: 26px;
+  min-height: 76vh;
+  display: flex;
+  align-items: flex-end;
   overflow: hidden;
-  border: 1px solid var(--border-strong);
-  box-shadow: var(--shadow);
-  background: var(--surface);
+  background: #1c2920;
+  color: #f7efe2;
+  border-bottom: 2px solid var(--amber);
 }
 
-.botanical-stage img {
-  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+.apothecary-hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
 }
 
-.botanical-stage:hover img {
-  transform: scale(1.025);
+.apothecary-hero:hover .apothecary-hero-img {
+  transform: scale(1.03);
 }
 
-/* Scent Cards */
+.apothecary-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(24, 18, 12, 0.84) 0%,
+    rgba(24, 18, 12, 0.54) 48%,
+    rgba(24, 18, 12, 0.22) 100%
+  );
+}
+
+@media (max-width: 768px) {
+  .apothecary-scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(24, 18, 12, 0.25) 0%,
+      rgba(24, 18, 12, 0.72) 55%,
+      rgba(24, 18, 12, 0.92) 100%
+    );
+  }
+}
+
+/* Interactive 3D Scent Pyramid Card */
+.pyramid-wrap {
+  perspective: 1100px;
+}
+
+.pyramid-card {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+  will-change: transform;
+}
+
+/* Apothecary Product Cards */
 .scent-card {
   position: relative;
   overflow: hidden;
@@ -123,27 +168,28 @@ textarea {
 }
 
 .scent-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-5px);
   border-color: var(--border-strong);
   box-shadow: var(--shadow);
 }
 
-.btn-sage {
-  background: var(--sage);
-  color: #f4faf5;
+.btn-amber {
+  background: linear-gradient(135deg, var(--amber), var(--amber-bright));
+  color: #fff8f0;
   border: none;
   cursor: pointer;
   font-weight: 600;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: filter 0.2s ease, transform 0.2s ease, box-shadow 0.25s ease;
 }
 
-[data-theme="night"] .btn-sage {
-  color: #0e1a13;
+[data-theme="night"] .btn-amber {
+  color: #16100a;
 }
 
-.btn-sage:hover {
-  background: var(--sage-deep);
+.btn-amber:hover {
+  filter: brightness(1.07);
   transform: translateY(-1px);
+  box-shadow: 0 12px 28px -10px rgba(141, 67, 28, 0.55);
 }
 
 .btn-outline {
@@ -155,15 +201,16 @@ textarea {
 }
 
 .btn-outline:hover {
-  background: var(--sage-soft);
-  border-color: var(--sage);
+  background: var(--amber-soft);
+  border-color: var(--amber);
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .botanical-stage img,
+  .apothecary-hero-img,
+  .pyramid-card,
   .scent-card,
-  .btn-sage,
+  .btn-amber,
   .btn-outline {
     transition: none !important;
     transform: none !important;
